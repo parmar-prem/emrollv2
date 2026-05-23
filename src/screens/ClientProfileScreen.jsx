@@ -2,7 +2,6 @@ import { useState } from 'react';
 import Icon from '../components/ui/Icon';
 import PillButton from '../components/ui/PillButton';
 import CompanyLogo from '../components/ui/CompanyLogo';
-import Badge from '../components/ui/Badge';
 import ProfileProjectsTab from './client/ProfileProjectsTab';
 import ProfileInvoicesTab from './client/ProfileInvoicesTab';
 import ProfileActivityTab from './client/ProfileActivityTab';
