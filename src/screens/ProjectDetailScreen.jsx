@@ -2,7 +2,6 @@ import { useState } from 'react';
 import Icon from '../components/ui/Icon';
 import PillButton from '../components/ui/PillButton';
 import Avatar from '../components/ui/Avatar';
-import Badge from '../components/ui/Badge';
 import TypeBadge from '../components/ui/TypeBadge';
 import ProjectStatusPill from '../components/ui/ProjectStatusPill';
 import OverviewTab from './project/OverviewTab';
